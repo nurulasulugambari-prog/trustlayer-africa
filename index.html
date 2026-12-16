@@ -2,108 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="theme-color" content="#0A1F3C" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A1F3C" />
     <meta
       name="description"
-      content="TrustLayer Africa is building digital trust tools with people and African communities in mind."
+      content="TrustLayer Africa — check suspicious messages, links and crypto tokens for fraud in seconds."
     />
-    <link rel="stylesheet" href="./src/styles.css" />
-    <title>TrustLayer Africa — Digital trust, built with Africa in mind</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>TrustLayer Africa — Fraud Detection & Trust Assessment</title>
   </head>
   <body>
-    <main>
-      <header class="topbar">
-        <a class="brand" href="#top" aria-label="TrustLayer Africa home">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.7-2.9 8.1-7 10-4.1-1.9-7-5.3-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-          </span>
-          <span>trustlayer<span class="brand-light">.africa</span></span>
-        </a>
-        <a class="top-link" href="#about">Our vision <span aria-hidden="true">↗</span></a>
-      </header>
-
-      <section class="hero" id="top">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> A digital trust initiative for Africa</div>
-          <h1>Make your next move online with <span>more confidence.</span></h1>
-          <p class="hero-intro">
-            The internet opens doors. TrustLayer Africa is being built to help people navigate
-            digital risks with clearer information and greater confidence.
-          </p>
-          <a class="primary-link" href="#about">Discover our vision <span aria-hidden="true">↓</span></a>
-          <div class="hero-note"><span aria-hidden="true">✓</span> Built around people, context, and informed choices</div>
-        </div>
-
-        <div class="hero-art" role="img" aria-label="Abstract illustration representing digital trust">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit orbit-three"></div>
-          <div class="glow"></div>
-          <div class="trust-emblem">
-            <div class="emblem-inner" aria-hidden="true">
-              <svg viewBox="0 0 64 64"><path d="M32 7 52 15v14c0 14-8.3 23.2-20 29-11.7-5.8-20-15-20-29V15l20-8Z"/><path d="m23 32 6 6 13-14"/></svg>
-            </div>
-          </div>
-          <div class="signal signal-top"><span class="signal-dot"></span> Trust, made clearer</div>
-          <div class="signal signal-bottom"><span class="signal-bars"><i></i><i></i><i></i></span> Confidence through context</div>
-          <span class="art-caption">A safer digital future starts with trust.</span>
-        </div>
-      </section>
-
-      <section class="focus-strip" aria-label="Areas of focus">
-        <span>Our focus</span>
-        <div><i></i> Digital confidence</div>
-        <div><i></i> Accessible information</div>
-        <div><i></i> African-led innovation</div>
-      </section>
-
-      <section class="about" id="about">
-        <div class="section-heading">
-          <p class="eyebrow">A foundation for digital trust</p>
-          <h2>More understanding.<br /><span>Better decisions.</span></h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            From messages and links to emerging digital assets, online choices can carry real
-            consequences. We believe people deserve tools that make the unfamiliar easier to
-            understand.
-          </p>
-          <p>
-            TrustLayer Africa is an initiative focused on making digital trust more accessible.
-            We’re shaping the foundation now, with local context and people at the heart of it.
-          </p>
-        </div>
-      </section>
-
-      <section class="principles" aria-label="Our principles">
-        <article class="principle-card">
-          <div class="principle-top"><span>01</span><span aria-hidden="true">◇</span></div>
-          <h3>Clarity before action</h3>
-          <p>Make it easier to pause, ask questions, and make informed decisions online.</p>
-        </article>
-        <article class="principle-card">
-          <div class="principle-top"><span>02</span><span aria-hidden="true">◎</span></div>
-          <h3>Designed for context</h3>
-          <p>Build digital trust tools with the needs and realities of African communities in mind.</p>
-        </article>
-        <article class="principle-card">
-          <div class="principle-top"><span>03</span><span aria-hidden="true">✳</span></div>
-          <h3>Technology with people at its center</h3>
-          <p>Present useful information in a way that feels understandable, not intimidating.</p>
-        </article>
-      </section>
-
-      <footer>
-        <a class="brand footer-brand" href="#top">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.7-2.9 8.1-7 10-4.1-1.9-7-5.3-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-          </span>
-          <span>trustlayer<span class="brand-light">.africa</span></span>
-        </a>
-        <span>Digital trust, built with Africa in mind.</span>
-        <span>© 2026 TrustLayer Africa</span>
-      </footer>
-    </main>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
